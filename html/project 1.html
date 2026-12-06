@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="/css/projectstyle1.css">
+</head>
+<body>
+
+  <div class="box">
+    <h2>Currency Converter</h2>
+
+    <p>Amount:</p>
+    <input type="number" id="amount" value="1">
+
+    <p>From:</p>
+    <select id="fromCurrency"></select>
+
+    <br><br>
+    <button onclick="swapCurrencies()">Swap</button>
+
+    <p>To:</p>
+    <select id="toCurrency"></select>
+
+    <br><br>
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result">Result will show here</h3>
+
+    <hr>
+
+    <h4>Last 5 Conversions:</h4>
+    <ul id="historyList"></ul>
+  </div>
+
+  <script src="/js/projectscript 1.js"></script>
+</body>
+</html>

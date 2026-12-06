@@ -1,0 +1,38 @@
+body {
+  font-family: Arial;
+  background-color: lightgray;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.box {
+  background-color: white;
+  width: 320px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+input, select {
+  width: 90%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkblue;
+}
+
+ul {
+  text-align: left;
+}
